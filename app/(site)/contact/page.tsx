@@ -87,6 +87,7 @@ export default function ContactPage() {
                     <h3 className="text-lg font-medium text-gray-900">Email</h3>
                     <p className="mt-1 text-gray-600">info@topicallogomats.co.za</p>
                   </div>
+                </div>
               </div>
             </div>
 
