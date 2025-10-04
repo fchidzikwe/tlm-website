@@ -1,0 +1,15 @@
+<svg viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Isuzu Blue Background -->
+  <rect width="200" height="80" fill="#0066cc" rx="8"/>
+
+  <!-- Isuzu Diamond Logo -->
+  <g transform="translate(25, 25)">
+    <path d="M15 5 L25 15 L15 25 L5 15 Z" fill="white"/>
+    <path d="M15 8 L22 15 L15 22 L8 15 Z" fill="#0066cc"/>
+  </g>
+
+  <!-- Isuzu Text -->
+  <text x="100" y="50" textAnchor="middle" fill="white" fontSize="24" fontWeight="bold" fontFamily="Arial, sans-serif">
+    ISUZU
+  </text>
+</svg>

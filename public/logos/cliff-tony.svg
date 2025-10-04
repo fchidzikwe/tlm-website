@@ -1,0 +1,17 @@
+<svg viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Black Background -->
+  <rect width="200" height="80" fill="#1a1a1a" rx="8"/>
+
+  <!-- Energy Lightning Bolt -->
+  <g transform="translate(25, 20)">
+    <path d="M15 5 L5 25 L12 25 L8 40 L18 20 L11 20 L15 5 Z" fill="#dc2626"/>
+  </g>
+
+  <!-- Company Text -->
+  <text x="100" y="35" textAnchor="middle" fill="#dc2626" fontSize="16" fontWeight="bold" fontFamily="Arial, sans-serif">
+    CLIFF &amp; TONY
+  </text>
+  <text x="100" y="55" textAnchor="middle" fill="white" fontSize="16" fontWeight="bold" fontFamily="Arial, sans-serif">
+    ENERGY
+  </text>
+</svg>

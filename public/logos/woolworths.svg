@@ -1,0 +1,17 @@
+<svg viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Woolworths Green Background -->
+  <rect width="200" height="80" fill="#006747" rx="8"/>
+
+  <!-- Woolworths W Icon -->
+  <g transform="translate(20, 25)">
+    <path d="M5 5 L10 25 L15 10 L20 25 L25 5 L20 5 L17.5 15 L15 7.5 L12.5 15 L10 5 Z" fill="white"/>
+  </g>
+
+  <!-- Woolworths Text -->
+  <text x="100" y="40" textAnchor="middle" fill="white" fontSize="18" fontWeight="bold" fontFamily="Arial, sans-serif">
+    WOOLWORTHS
+  </text>
+  <text x="100" y="58" textAnchor="middle" fill="white" fontSize="10" fontFamily="Arial, sans-serif">
+    GOOD BUSINESS JOURNEY
+  </text>
+</svg>

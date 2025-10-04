@@ -1,0 +1,14 @@
+<svg viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Engen Blue Background -->
+  <rect width="200" height="80" fill="#003d82" rx="8"/>
+
+  <!-- Engen Text -->
+  <text x="100" y="45" textAnchor="middle" fill="white" fontSize="24" fontWeight="bold" fontFamily="Arial, sans-serif">
+    ENGEN
+  </text>
+
+  <!-- Stylized fuel drop -->
+  <g transform="translate(30, 25)">
+    <path d="M10 5 Q15 10 15 20 Q15 27 10 30 Q5 27 5 20 Q5 10 10 5 Z" fill="white"/>
+  </g>
+</svg>

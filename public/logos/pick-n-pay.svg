@@ -1,0 +1,20 @@
+<svg viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pick n Pay Green Background -->
+  <rect width="200" height="80" fill="#00a651" rx="8"/>
+
+  <!-- Pick n Pay Text -->
+  <text x="100" y="35" textAnchor="middle" fill="white" fontSize="20" fontWeight="bold" fontFamily="Arial, sans-serif">
+    PICK n PAY
+  </text>
+  <text x="100" y="55" textAnchor="middle" fill="white" fontSize="12" fontFamily="Arial, sans-serif">
+    More for you
+  </text>
+
+  <!-- Stylized basket/shopping icon -->
+  <g transform="translate(20, 25)">
+    <rect x="0" y="15" width="20" height="15" fill="none" stroke="white" stroke-width="1.5" rx="2"/>
+    <path d="M5 15 L5 10 Q5 8 7 8 L13 8 Q15 8 15 10 L15 15" fill="none" stroke="white" stroke-width="1.5"/>
+    <circle cx="7" cy="35" r="2" fill="white"/>
+    <circle cx="13" cy="35" r="2" fill="white"/>
+  </g>
+</svg>

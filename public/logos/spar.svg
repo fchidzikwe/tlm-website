@@ -1,0 +1,17 @@
+<svg viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- SPAR Red Background -->
+  <rect width="200" height="80" fill="#d52b1e" rx="8"/>
+
+  <!-- SPAR Text -->
+  <text x="100" y="50" textAnchor="middle" fill="white" fontSize="32" fontWeight="bold" fontFamily="Arial, sans-serif">
+    SPAR
+  </text>
+
+  <!-- SPAR Pine Tree Icon -->
+  <g transform="translate(30, 20)">
+    <polygon points="10,5 15,15 5,15" fill="white"/>
+    <polygon points="8,12 12,20 6,20" fill="white"/>
+    <polygon points="7,17 11,25 5,25" fill="white"/>
+    <rect x="8.5" y="25" width="3" height="8" fill="white"/>
+  </g>
+</svg>

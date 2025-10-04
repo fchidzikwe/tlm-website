@@ -1,0 +1,18 @@
+<svg viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Bay Argo Navy Background -->
+  <rect width="200" height="80" fill="#1e3a8a" rx="8"/>
+
+  <!-- Bay Argo Text -->
+  <text x="100" y="35" textAnchor="middle" fill="white" fontSize="16" fontWeight="bold" fontFamily="Arial, sans-serif">
+    BAY ARGO
+  </text>
+  <text x="100" y="55" textAnchor="middle" fill="#fbbf24" fontSize="12" fontFamily="Arial, sans-serif">
+    LOGISTICS
+  </text>
+
+  <!-- Ship/Wave symbol -->
+  <g transform="translate(20, 25)">
+    <path d="M5 20 Q10 15 15 20 Q20 25 25 20" fill="none" stroke="white" strokeWidth="2"/>
+    <path d="M8 15 L12 10 L16 15 L12 18 Z" fill="white"/>
+  </g>
+</svg>

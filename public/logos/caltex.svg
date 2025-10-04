@@ -1,0 +1,14 @@
+<svg viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Caltex Red Background -->
+  <rect width="200" height="80" fill="#e31e24" rx="8"/>
+
+  <!-- Caltex Text -->
+  <text x="100" y="45" textAnchor="middle" fill="white" fontSize="22" fontWeight="bold" fontFamily="Arial, sans-serif">
+    CALTEX
+  </text>
+
+  <!-- Star symbol -->
+  <g transform="translate(25, 25)">
+    <path d="M15 5 L18 12 L25 12 L20 17 L22 25 L15 20 L8 25 L10 17 L5 12 L12 12 Z" fill="white"/>
+  </g>
+</svg>
